@@ -1,0 +1,28 @@
+name = "StorageSizing"
+uuid = "0a27b653-6421-439d-8a80-0172a23c7951"
+version = "1.0.0"
+
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+EnergyModelsBase = "5d7e687e-f956-46f3-9045-6f5a5fd49f50"
+EnergyModelsHeat = "ad1b8b27-e232-4da9-b498-bea9c19a30d7"
+EnergyModelsInvestments = "fca3f8eb-b383-437d-8e7b-aac76bb2004f"
+EnergyModelsRenewableProducers = "b007c34f-ba52-4995-ba37-fffe79fbde35"
+HiGHS = "87dc4568-4c63-4d18-b0c0-bb2238e4078b"
+JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
+TimeStruct = "f9ed5ce0-9f41-4eaa-96da-f38ab8df101c"
+YAML = "ddb6d928-2868-570f-bddf-ab3f9cf99eb6"
+
+[compat]
+CSV = "0.10"
+DataFrames = "1.8"
+EnergyModelsBase = "0.10"
+EnergyModelsHeat = "0.2"
+EnergyModelsInvestments = "0.9"
+EnergyModelsRenewableProducers = "0.7"
+HiGHS = "1.24"
+JuMP = "1.31"
+TimeStruct = "0.9"
+YAML = "0.4"
+julia = "1.11"

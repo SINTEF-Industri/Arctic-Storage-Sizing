@@ -1,0 +1,35 @@
+# Isfjord Radio energy system. Energy in kWh, power in kW, diesel in litres, costs in EUR (2024).
+
+horizon_years: 20
+discount_rate: 0.07
+co2_limit_kg_per_year: 87600      # 32,687 L of diesel
+
+pv_kwp: 298
+boiler_kw: 124
+
+diesel:
+  price_eur_per_l: 1.71
+  co2_kg_per_l: 2.68
+
+generator:
+  capacity_kw: 200
+  litres_per_kwh: 0.4             # 2.5 kWh of electricity per litre
+  heat_per_kwh: 0.42              # recovered heat per kWh of electricity
+
+battery:
+  power_kw: 180
+  charge_efficiency: 0.98
+  discharge_efficiency: 0.97
+  capex_eur_per_kwh: 250
+  lifetime_years: 15
+  max_kwh: 1000
+
+tes:
+  power_kw: 180
+  heat_loss_per_hour: 0.005       # share of the stored energy
+  capex_eur_per_kwh: 20
+  lifetime_years: 30
+  max_kwh: 2000
+
+unserved_penalty_eur_per_kwh: 1.0e4
+heat_dump_cost_eur_per_kwh: 0.1
